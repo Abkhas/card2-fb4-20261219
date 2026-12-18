@@ -1,0 +1,7 @@
+best-card-game-20261218-0000-kit/
+.fresh-kit/
+kit.tar.gz
+out/
+node_modules/
+fb4-card2-transcripts.tar.gz
+*.log
